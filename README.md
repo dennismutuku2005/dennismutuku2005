@@ -13,7 +13,4 @@
 </a>
 
 <br/><br/>
-
-[![committers.top badge](https://user-badge.committers.top/kenya/dennismuuo.svg)](https://user-badge.committers.top/kenya/dennismuuo)
-
 </div>
