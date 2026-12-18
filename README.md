@@ -5,19 +5,15 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/dennis-muuo-7a1b0638b">
-<img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
 <a href="https://www.instagram.com/itzmuuo">
-<img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" alt="Instagram" />
-</a>
-
-<a href="https://user-badge.committers.top/kenya/dennismuuo">
-<img src="https://user-badge.committers.top/kenya/dennismuuo.svg" alt="Committers Top Kenya" />
+  <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white" alt="Instagram" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=dennismuuo&color=blueviolet&style=flat-square" alt="Profile Views" />
+[![committers.top badge](https://user-badge.committers.top/kenya/dennismuuo.svg)](https://user-badge.committers.top/kenya/dennismuuo)
 
 </div>
